@@ -16,7 +16,7 @@ class ProductoFisicoTest {
          * Prueba para crear un producto físico y verificar sus atributos.
          */
         @Test
-        @DisplayName("Debe crear un producto fisico y pedir envio")
+        @DisplayName("Debe crear un producto fisico y no pedir envio")
         void crearProductoFisico() {
                 // Implementar prueba para crear un producto físico
                 ProductoFisico teclado = new ProductoFisico("PROD-001", "Teclado mecánico", new BigDecimal("80000.00"),
@@ -31,6 +31,7 @@ class ProductoFisicoTest {
                 assertThat(teclado.getStock()).isEqualTo(10);
                 assertThat(teclado.getStockMinimo()).isEqualTo(3);
                 assertThat(teclado.getPesoKg()).isEqualTo(1.2);
+                assertThat(teclado.pedirEnvio()).isFalse();
         }
 
         /**
