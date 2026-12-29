@@ -35,15 +35,14 @@ class ProductoDigitalTest {
         assertThat(encarta.pedirEnvio()).isFalse();
     }
 
-    // @Test
-    // @DisplayName("Este test comprueba que no se requieren pedidos de envio para
-    // productos digitales")
-    // void testCrearProductoDigitalNoRequiereEnvio() {
-    // Producto encarta = new ProductoDigital("PRODDIGITAL-001", "Encarta", new
-    // BigDecimal("10000.00"), Categoria.SOFTWARE,
-    // "HTTP://mitiendadigital.com/downloads/software/encarta/","Ax123Fn85P");
+    @Test
+    @DisplayName("Este test comprueba que no se requieren pedidos de envio para productos digitales")
+    void testCrearProductoDigitalNoRequiereEnvio() {
+        ProductoDigital encarta = new ProductoDigital("PRODDIGITAL-001", "Encarta", new BigDecimal("10000.00"),
+                Categoria.SOFTWARE,
+                "HTTP://mitiendadigital.com/downloads/software/encarta/", "Ax123Fn85P");
 
-    // assertThat(encarta.pedirEnvio()).isFalse();
-    // }
+        assertThat(encarta.pedirEnvio()).isFalse();
+    }
 
 }

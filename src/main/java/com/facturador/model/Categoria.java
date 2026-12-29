@@ -2,10 +2,11 @@ package com.facturador.model;
 
 public enum Categoria {
     ELECTRONICA,
-    ROPA,
-    ALIMENTOS,
-    HOGAR,
-    JUGUETES,
-    LIBROS,
+    MONITOR,
+    PERIFERICOS,
+    GPU,
+    MEMORIA,
+    CPU,
+    DISCO,
     SOFTWARE
 }
