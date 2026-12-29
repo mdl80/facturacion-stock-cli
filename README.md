@@ -31,3 +31,13 @@ com.facturador
 ├── service/                  # Lógica de negocio y estrategias de cálculo fiscal
 ├── exception/                # Excepciones personalizadas de dominio
 └── ui/                       # Interfaz de usuario por línea de comandos (CLI)
+ ``` 
+
+# Deudas técnicas
+
+## Revisión de Sprint 1 con refactorización de la clase padre.
+
+- Renombrar o separar `pedirEnvio()` en `ProductoFisico` (`necesitaReposicion()` vs. si requiere envío).
+- Evaluar si conviene declarar `requiereEnvio()` / `hayStockDisponible(int)` en `Producto` o resolverlo con un `switch` en `FacturacionService`.
+
+
